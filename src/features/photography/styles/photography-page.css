@@ -1,0 +1,358 @@
+﻿.photography-page {
+  overflow: hidden;
+  background: #f4f0e8;
+  color: #191817;
+}
+
+.photography-opening {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  min-height: 720px;
+  align-items: center;
+  gap: 5vw;
+  padding: 7rem 6vw 5rem;
+}
+
+.photography-opening__copy {
+  max-width: 650px;
+}
+
+.photography-opening__back {
+  display: inline-block;
+  margin-bottom: 3rem;
+  color: #777168;
+  font-size: 0.85rem;
+  text-decoration: none;
+  transition: color 200ms ease;
+}
+
+.photography-opening__back:hover {
+  color: #a88b69;
+}
+
+.photography-opening__copy h1 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(5rem, 9.5vw, 10rem);
+  font-weight: 400;
+  letter-spacing: -0.07em;
+  line-height: 0.83;
+}
+
+.photography-opening__copy p {
+  max-width: 370px;
+  margin: 2rem 0 0;
+  color: #706b63;
+  font-size: 0.98rem;
+  line-height: 1.8;
+}
+
+.photography-opening__image {
+  height: min(66vw, 680px);
+  min-height: 460px;
+  overflow: hidden;
+}
+
+.photography-opening__image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.photography-collection {
+  padding: 6rem 6vw 8rem;
+  background: #191817;
+  color: #f4f0e8;
+}
+
+.photography-collection__heading {
+  margin-bottom: 4rem;
+}
+
+.photography-collection__heading h2 {
+  margin: 0 0 2rem;
+  font-family: var(--font-display);
+  font-size: clamp(3rem, 5.5vw, 5.5rem);
+  font-weight: 400;
+  letter-spacing: -0.05em;
+}
+
+.photography-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+.photography-filter {
+  min-height: 42px;
+  padding: 0.65rem 1.15rem;
+  border: 1px solid rgba(244, 240, 232, 0.28);
+  border-radius: 100px;
+  background: transparent;
+  color: rgba(244, 240, 232, 0.72);
+  font: inherit;
+  font-size: 0.82rem;
+  cursor: pointer;
+  transition:
+    color 200ms ease,
+    background-color 200ms ease,
+    border-color 200ms ease;
+}
+
+.photography-filter:hover,
+.photography-filter.is-active {
+  border-color: #d8cdbd;
+  background: #d8cdbd;
+  color: #191817;
+}
+
+.photography-filter:focus-visible {
+  outline: 2px solid #a88b69;
+  outline-offset: 4px;
+}
+
+.photography-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  column-gap: 3.5rem;
+  row-gap: 5rem;
+}
+
+.photography-card { display:block; color:inherit; text-decoration:none; }
+
+.photography-card--wide {
+  width: 100%;
+}
+
+.photography-card--portrait {
+  width: 83%;
+}
+
+.photography-card:nth-child(even) {
+  margin-top: 7rem;
+}
+
+.photography-card__image {
+  width: 100%;
+  aspect-ratio: 1.2 / 1;
+  overflow: hidden;
+  background: #302d29;
+}
+
+.photography-card--portrait .photography-card__image {
+  aspect-ratio: 0.82 / 1;
+}
+
+.photography-card__image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 850ms cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.photography-card:hover .photography-card__image img {
+  transform: scale(1.045);
+}
+
+.photography-card__details {
+  padding-top: 1.2rem;
+}
+
+.photography-card__details h3 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 3.5vw, 3.3rem);
+  font-weight: 400;
+  line-height: 1.05;
+}
+
+.photography-card__details p {
+  margin: 0.5rem 0 0;
+  color: rgba(244, 240, 232, 0.62);
+  font-size: 0.82rem;
+}
+
+.photography-empty {
+  padding: 3rem 0;
+  color: #d8cdbd;
+}
+
+.photography-films-link {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  min-height: 560px;
+  background: #d8cdbd;
+}
+
+.photography-films-link__image {
+  min-height: 560px;
+  overflow: hidden;
+}
+
+.photography-films-link__image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.photography-films-link__copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  padding: clamp(2.5rem, 7vw, 7rem);
+}
+
+.photography-films-link__copy h2 {
+  max-width: 500px;
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(3.5rem, 6vw, 6.5rem);
+  font-weight: 400;
+  letter-spacing: -0.06em;
+  line-height: 0.95;
+}
+
+.photography-films-link__copy p {
+  margin: 1.5rem 0 2rem;
+  color: #625b52;
+}
+
+.photography-films-link__copy a {
+  display: inline-block;
+  padding-bottom: 8px;
+  color: #191817;
+  font-size: 0.85rem;
+  text-decoration: none;
+}
+
+.photography-films-link__copy a:hover {
+  color: #806547;
+  border-color: #806547;
+}
+
+@media (max-width: 900px) {
+  .photography-opening {
+    grid-template-columns: 1fr;
+    min-height: auto;
+    gap: 3rem;
+    padding: 8rem 5vw 4rem;
+  }
+
+  .photography-opening__image {
+    height: 75vw;
+    min-height: 420px;
+    max-height: 680px;
+  }
+
+  .photography-collection {
+    padding: 5rem 5vw 6rem;
+  }
+
+  .photography-card--portrait {
+    width: 92%;
+  }
+
+  .photography-card:nth-child(even) {
+    margin-top: 5rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .photography-opening {
+    gap: 2rem;
+    padding: 7rem 1.25rem 3rem;
+  }
+
+  .photography-opening__back {
+    margin-bottom: 2rem;
+  }
+
+  .photography-opening__copy h1 {
+    font-size: clamp(4.5rem, 17vw, 6.5rem);
+  }
+
+  .photography-opening__copy p {
+    margin-top: 1.5rem;
+    font-size: 0.9rem;
+  }
+
+  .photography-opening__image {
+    height: 115vw;
+    min-height: 360px;
+  }
+
+  .photography-collection {
+    padding: 4rem 1.25rem 5rem;
+  }
+
+  .photography-collection__heading {
+    margin-bottom: 2.5rem;
+  }
+
+  .photography-collection__heading h2 {
+    font-size: 3.5rem;
+  }
+
+  .photography-filters {
+    gap: 0.45rem;
+  }
+
+  .photography-filter {
+    min-height: 38px;
+    padding: 0.55rem 0.85rem;
+    font-size: 0.75rem;
+  }
+
+  .photography-grid {
+    grid-template-columns: 1fr;
+    row-gap: 3rem;
+  }
+
+  .photography-card--wide,
+  .photography-card--portrait {
+    width: 100%;
+  }
+
+  .photography-card:nth-child(even) {
+    margin-top: 0;
+  }
+
+  .photography-card__image,
+  .photography-card--portrait .photography-card__image {
+    aspect-ratio: 0.95 / 1;
+  }
+
+  .photography-card__details h3 {
+    font-size: 2.3rem;
+  }
+
+  .photography-films-link {
+    grid-template-columns: 1fr;
+  }
+
+  .photography-films-link__image {
+    min-height: 380px;
+    height: 90vw;
+  }
+
+  .photography-films-link__copy {
+    padding: 4rem 1.5rem;
+  }
+
+  .photography-films-link__copy h2 {
+    font-size: 4rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .photography-card__image img,
+  .photography-opening__back {
+    transition: none;
+  }
+}

@@ -1,0 +1,276 @@
+﻿.exhibition-invitation {
+  position: relative;
+  overflow: hidden;
+  padding: 85px var(--page-padding);
+  color: var(--color-ivory);
+  background: var(--color-ivory);
+}
+
+.exhibition-invitation__environment {
+  position: relative;
+  display: flex;
+  min-height: 760px;
+  align-items: center;
+  overflow: hidden;
+  isolation: isolate;
+  background:
+    radial-gradient(ellipse at 72% 45%, #494136 0%, #24211e 40%, #151412 82%);
+}
+
+.exhibition-invitation__architecture {
+  position: absolute;
+  top: 0;
+  right: -3%;
+  bottom: 0;
+  width: 65%;
+  perspective: 1400px;
+}
+
+.exhibition-invitation__outer-arch {
+  position: absolute;
+  top: 7%;
+  right: 12%;
+  bottom: -8%;
+  width: 65%;
+  overflow: hidden;
+  border: 1px solid rgba(216, 205, 189, 0.22);
+  border-bottom: 0;
+  border-radius: 50% 50% 0 0 / 28% 28% 0 0;
+  background: linear-gradient(145deg, #39342d, #171613 72%);
+  box-shadow:
+    -35px 0 90px rgba(0, 0, 0, 0.3),
+    inset 15px 0 35px rgba(255, 255, 255, 0.025);
+  transform: rotateY(-12deg);
+}
+
+.exhibition-invitation__inner-arch {
+  position: absolute;
+  top: 8%;
+  right: 9%;
+  bottom: 0;
+  left: 9%;
+  overflow: hidden;
+  border: 1px solid rgba(216, 205, 189, 0.15);
+  border-bottom: 0;
+  border-radius: 50% 50% 0 0 / 28% 28% 0 0;
+  background: #191714;
+}
+
+.exhibition-invitation__light {
+  position: absolute;
+  z-index: 1;
+  top: 12%;
+  left: 12%;
+  width: 76%;
+  height: 65%;
+  border-radius: 50%;
+  background: radial-gradient(
+    ellipse,
+    rgba(214, 182, 137, 0.42),
+    rgba(214, 182, 137, 0.12) 42%,
+    transparent 72%
+  );
+  filter: blur(30px);
+  animation: exhibition-light-breathe 8s ease-in-out infinite alternate;
+  pointer-events: none;
+}
+
+.exhibition-invitation__gallery-space {
+  position: absolute;
+  z-index: 2;
+  inset: 17% 17% 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(
+    180deg,
+    rgba(207, 177, 137, 0.12),
+    rgba(15, 14, 12, 0.15)
+  );
+}
+
+.exhibition-invitation__gallery-frame {
+  width: 55%;
+  height: 55%;
+  padding: 10px;
+  background: #29251f;
+  box-shadow:
+    0 20px 70px rgba(0, 0, 0, 0.5),
+    0 0 45px rgba(214, 182, 137, 0.08);
+  transform: translateY(-8%);
+}
+
+.exhibition-invitation__gallery-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 35%;
+  filter: saturate(0.82) contrast(1.04);
+}
+
+.exhibition-invitation__floor {
+  position: absolute;
+  z-index: 3;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  height: 30%;
+  background: linear-gradient(
+    180deg,
+    transparent,
+    rgba(9, 8, 7, 0.8)
+  );
+  clip-path: polygon(35% 0, 100% 0, 100% 100%, 0 100%);
+  pointer-events: none;
+}
+
+.exhibition-invitation__copy {
+  position: relative;
+  z-index: 4;
+  width: min(58%, 720px);
+  padding: 85px 0 85px 8%;
+}
+
+.exhibition-invitation__copy h2 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(5rem, 9vw, 9rem);
+  font-weight: 400;
+  letter-spacing: -0.075em;
+  line-height: 0.82;
+}
+
+.exhibition-invitation__copy h2 span {
+  display: block;
+  padding-left: 10%;
+  color: #d0b18b;
+  font-style: italic;
+}
+
+.exhibition-invitation__copy p {
+  max-width: 370px;
+  margin: 32px 0 0;
+  color: rgba(244, 240, 232, 0.72);
+  font-size: 0.84rem;
+  line-height: 1.9;
+}
+
+.exhibition-invitation__copy a {
+  display: inline-flex;
+  min-height: 50px;
+  align-items: center;
+  margin-top: 30px;
+  padding: 0 22px;
+  border: 1px solid rgba(244, 240, 232, 0.65);
+  color: var(--color-ivory);
+  font-size: 0.64rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition:
+    color 250ms ease,
+    background 250ms ease;
+}
+
+.exhibition-invitation__copy a:hover {
+  color: var(--color-ink);
+  background: var(--color-ivory);
+}
+
+@keyframes exhibition-light-breathe {
+  from {
+    opacity: 0.65;
+    transform: scale(0.92);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1.08);
+  }
+}
+
+@media (max-width: 950px) {
+  .exhibition-invitation {
+    padding: 55px var(--page-padding);
+  }
+
+  .exhibition-invitation__environment {
+    min-height: 700px;
+  }
+
+  .exhibition-invitation__architecture {
+    right: -18%;
+    width: 82%;
+  }
+
+  .exhibition-invitation__copy {
+    width: 75%;
+    padding-left: 6%;
+  }
+}
+
+@media (max-width: 650px) {
+  .exhibition-invitation {
+    padding: 25px 12px;
+  }
+
+  .exhibition-invitation__environment {
+    min-height: 710px;
+    align-items: flex-start;
+  }
+
+  .exhibition-invitation__architecture {
+    top: 22%;
+    right: -30%;
+    bottom: 0;
+    width: 105%;
+    opacity: 0.85;
+  }
+
+  .exhibition-invitation__outer-arch {
+    top: 0;
+    right: 7%;
+    width: 75%;
+  }
+
+  .exhibition-invitation__copy {
+    width: 100%;
+    padding: 75px 23px 0;
+  }
+
+  .exhibition-invitation__copy h2 {
+    font-size: clamp(4.4rem, 15vw, 6rem);
+  }
+
+  .exhibition-invitation__copy h2 span {
+    padding-left: 5%;
+  }
+
+  .exhibition-invitation__copy p {
+    max-width: 290px;
+    margin-top: 23px;
+    font-size: 0.78rem;
+  }
+
+  .exhibition-invitation__copy a {
+    margin-top: 22px;
+  }
+
+  .exhibition-invitation__gallery-frame {
+    width: 62%;
+    height: 48%;
+    padding: 7px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .exhibition-invitation__light {
+    animation: none;
+  }
+
+  .exhibition-invitation__copy a {
+    transition: none;
+  }
+}

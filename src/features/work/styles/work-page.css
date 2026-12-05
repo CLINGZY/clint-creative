@@ -1,0 +1,372 @@
+﻿.work-page {
+  background: #f4f0e8;
+  color: #191817;
+}
+
+.work-hero {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  min-height: 760px;
+  padding: 7rem 6vw 5rem;
+  gap: 5vw;
+  align-items: center;
+}
+
+.work-hero__copy {
+  max-width: 620px;
+  padding: 2rem 0;
+}
+
+.work-hero__copy h1 {
+  margin: 0;
+  font-family: 'Cormorant Garamond Variable', serif;
+  font-size: clamp(5rem, 9vw, 10rem);
+  font-weight: 400;
+  line-height: 0.82;
+  letter-spacing: -0.055em;
+}
+
+.work-hero__copy p {
+  max-width: 390px;
+  margin: 2.5rem 0 0;
+  color: #706b63;
+  font-size: 1rem;
+  line-height: 1.8;
+}
+
+.work-hero__image {
+  height: min(68vw, 690px);
+  min-height: 470px;
+  overflow: hidden;
+}
+
+.work-hero__image img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: center;
+}
+
+.work-collection {
+  padding: 6rem 6vw 8rem;
+}
+
+.work-collection__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  margin-bottom: 3.5rem;
+}
+
+.work-collection__top h2 {
+  margin: 0;
+  font-family: 'Cormorant Garamond Variable', serif;
+  font-size: clamp(3rem, 5vw, 5rem);
+  font-weight: 400;
+  letter-spacing: -0.04em;
+}
+
+.work-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.work-filter {
+  min-height: 42px;
+  padding: 0.65rem 1.15rem;
+  border: 1px solid #c9c0b3;
+  border-radius: 100px;
+  background: transparent;
+  color: #706b63;
+  font: inherit;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition:
+    color 200ms ease,
+    background-color 200ms ease,
+    border-color 200ms ease;
+}
+
+.work-filter:hover,
+.work-filter.is-active {
+  border-color: #191817;
+  background: #191817;
+  color: #f4f0e8;
+}
+
+.work-filter:focus-visible {
+  outline: 2px solid #a88b69;
+  outline-offset: 3px;
+}
+
+.work-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 3.5rem;
+  row-gap: 5rem;
+  align-items: start;
+}
+
+.work-card--portrait {
+  width: 82%;
+}
+
+.work-card--landscape {
+  width: 100%;
+}
+
+.work-card:nth-child(even) {
+  margin-top: 8rem;
+}
+
+.work-card__link {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}
+
+.work-card__image {
+  width: 100%;
+  aspect-ratio: 1.12 / 1;
+  overflow: hidden;
+  background: #d8cdbd;
+}
+
+.work-card--portrait .work-card__image {
+  aspect-ratio: 0.82 / 1;
+}
+
+.work-card__image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 800ms cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.work-card__link:hover .work-card__image img {
+  transform: scale(1.045);
+}
+
+.work-card__details {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-top: 1.2rem;
+}
+
+.work-card__details h3 {
+  margin: 0;
+  font-family: 'Cormorant Garamond Variable', serif;
+  font-size: clamp(1.8rem, 3vw, 2.8rem);
+  font-weight: 400;
+  line-height: 1.1;
+}
+
+.work-card__details p {
+  margin: 0.45rem 0 0;
+  color: #777168;
+  font-size: 0.85rem;
+}
+
+.work-card__details > span {
+  padding-top: 0.5rem;
+  color: #777168;
+  font-size: 0.8rem;
+}
+
+.work-empty {
+  padding: 4rem 0;
+  color: #777168;
+}
+
+.work-pathways {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  background: #191817;
+}
+
+.work-pathway {
+  position: relative;
+  display: flex;
+  min-height: 560px;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: flex-start;
+  padding: 3rem;
+  overflow: hidden;
+  color: #fff;
+  text-decoration: none;
+  isolation: isolate;
+}
+
+.work-pathway::after {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgb(0 0 0 / 8%) 10%,
+    rgb(0 0 0 / 68%) 100%
+  );
+  content: '';
+}
+
+.work-pathway img {
+  position: absolute;
+  z-index: -2;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 900ms cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.work-pathway:hover img {
+  transform: scale(1.045);
+}
+
+.work-pathway__title {
+  font-family: 'Cormorant Garamond Variable', serif;
+  font-size: clamp(3.5rem, 6vw, 6rem);
+  line-height: 1;
+}
+
+.work-pathway__description {
+  margin-top: 0.8rem;
+  color: #e3ddd3;
+  font-size: 0.95rem;
+}
+
+.work-pathway:focus-visible {
+  outline: 2px solid #f4f0e8;
+  outline-offset: -8px;
+}
+
+@media (max-width: 900px) {
+  .work-hero {
+    min-height: auto;
+    grid-template-columns: 1fr;
+    gap: 3rem;
+    padding: 8rem 5vw 4rem;
+  }
+
+  .work-hero__copy h1 {
+    max-width: 700px;
+  }
+
+  .work-hero__image {
+    height: 75vw;
+    min-height: 420px;
+    max-height: 680px;
+  }
+
+  .work-collection {
+    padding: 5rem 5vw 6rem;
+  }
+
+  .work-collection__top {
+    align-items: flex-start;
+    flex-direction: column;
+    margin-bottom: 2.5rem;
+  }
+
+  .work-card--portrait {
+    width: 92%;
+  }
+
+  .work-card:nth-child(even) {
+    margin-top: 5rem;
+  }
+
+  .work-pathway {
+    min-height: 430px;
+    padding: 2rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .work-hero {
+    padding: 7rem 1.25rem 3rem;
+    gap: 2rem;
+  }
+
+  .work-hero__copy h1 {
+    font-size: clamp(4.5rem, 17vw, 6.5rem);
+  }
+
+  .work-hero__copy p {
+    margin-top: 1.5rem;
+    font-size: 0.92rem;
+  }
+
+  .work-hero__image {
+    height: 115vw;
+    min-height: 360px;
+  }
+
+  .work-collection {
+    padding: 4rem 1.25rem 5rem;
+  }
+
+  .work-collection__top h2 {
+    font-size: 3.5rem;
+  }
+
+  .work-filters {
+    gap: 0.45rem;
+  }
+
+  .work-filter {
+    min-height: 38px;
+    padding: 0.55rem 0.9rem;
+    font-size: 0.78rem;
+  }
+
+  .work-grid {
+    grid-template-columns: 1fr;
+    row-gap: 3rem;
+  }
+
+  .work-card--portrait,
+  .work-card--landscape {
+    width: 100%;
+  }
+
+  .work-card:nth-child(even) {
+    margin-top: 0;
+  }
+
+  .work-card__image,
+  .work-card--portrait .work-card__image {
+    aspect-ratio: 0.95 / 1;
+  }
+
+  .work-card__details h3 {
+    font-size: 2rem;
+  }
+
+  .work-pathways {
+    grid-template-columns: 1fr;
+  }
+
+  .work-pathway {
+    min-height: 420px;
+    padding: 2rem 1.5rem;
+  }
+
+  .work-pathway__title {
+    font-size: 4rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .work-card__image img,
+  .work-pathway img {
+    transition: none;
+  }
+}

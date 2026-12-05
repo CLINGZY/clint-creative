@@ -1,0 +1,79 @@
+﻿:root {
+  /* Brand colours */
+  --color-ink: #191817;
+  --color-ivory: #F4F0E8;
+  --color-sand: #D8CDBD;
+  --color-bronze: #A88B69;
+  --color-stone: #89857D;
+  --color-white: #FFFFFF;
+
+  /* Supporting colours */
+  --color-muted: #6F6A63;
+  --color-border: rgba(25, 24, 23, 0.14);
+  --color-border-light: rgba(255, 255, 255, 0.18);
+  --color-overlay: rgba(25, 24, 23, 0.72);
+
+  /* Typography */
+  --font-display: 'Cormorant Garamond Variable', Georgia, serif;
+  --font-body: 'Manrope Variable', Arial, sans-serif;
+
+  /* Fluid type scale */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.375rem;
+  --text-2xl: clamp(1.75rem, 3vw, 2.5rem);
+  --text-3xl: clamp(2.25rem, 5vw, 4rem);
+  --text-4xl: clamp(3rem, 7vw, 6rem);
+  --text-display: clamp(4rem, 11vw, 10rem);
+
+  /* Font weights */
+  --weight-light: 300;
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+
+  /* Spacing scale */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+  --space-32: 8rem;
+
+  /* Layout */
+  --container-width: 1440px;
+  --container-padding: clamp(1.25rem, 5vw, 5rem);
+  --section-spacing: clamp(5rem, 10vw, 10rem);
+
+  /* Borders and shapes */
+  --border-thin: 1px solid var(--color-border);
+  --radius-sm: 2px;
+  --radius-md: 4px;
+  --radius-lg: 8px;
+  --radius-full: 9999px;
+
+  /* Motion */
+  --duration-fast: 180ms;
+  --duration-normal: 350ms;
+  --duration-slow: 650ms;
+  --ease-standard: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-smooth: cubic-bezier(0.76, 0, 0.24, 1);
+
+  /* Layering */
+  --z-base: 1;
+  --z-dropdown: 100;
+  --z-header: 200;
+  --z-overlay: 300;
+  --z-modal: 400;
+  --z-cursor: 500;
+}

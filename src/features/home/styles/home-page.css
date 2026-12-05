@@ -1,0 +1,62 @@
+﻿.home-page {
+  position: relative;
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  background: var(--color-ivory);
+}
+
+/* Clear visual pauses between homepage chapters */
+.home-page > .featured-work,
+.home-page > .services-overview,
+.home-page > .creative-process,
+.home-page > .exhibition-invitation,
+.home-page > .homepage-contact {
+  margin-top: clamp(4rem, 8vw, 8rem);
+}
+
+/* Featured work */
+.home-page > .featured-work {
+  background: #191817;
+  scroll-margin-top: 40px;
+}
+
+/* Services */
+.home-page > .services-overview {
+  background: #191817;
+  scroll-margin-top: 40px;
+}
+
+/* Creative process */
+.home-page > .creative-process {
+  background: var(--color-ivory);
+  scroll-margin-top: 40px;
+}
+
+/* Exhibition */
+.home-page > .exhibition-invitation {
+  background: var(--color-ivory);
+  scroll-margin-top: 40px;
+}
+
+/* Final contact scene */
+.home-page > .homepage-contact {
+  background: #191817;
+  scroll-margin-top: 40px;
+}
+
+@media (max-width: 650px) {
+  .home-page > .featured-work,
+  .home-page > .services-overview,
+  .home-page > .creative-process,
+  .home-page > .exhibition-invitation,
+  .home-page > .homepage-contact {
+    margin-top: 4rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .home-page {
+    scroll-behavior: auto;
+  }
+}

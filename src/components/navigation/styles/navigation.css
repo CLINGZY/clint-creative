@@ -1,0 +1,183 @@
+.site-navigation {
+  position: sticky;
+  top: 0;
+  z-index: var(--z-header);
+  width: 100%;
+  color: var(--color-ivory);
+  background: #191817;
+}
+
+.site-navigation__inner {
+  width: 100%;
+  max-width: var(--container-width);
+  min-height: 88px;
+  margin-inline: auto;
+  padding-inline: var(--container-padding);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-8);
+}
+
+.site-navigation__brand {
+  display: inline-flex;
+  align-items: flex-start;
+  flex-shrink: 0;
+  color: var(--color-ivory);
+  font-size: var(--text-lg);
+  font-weight: var(--weight-bold);
+  letter-spacing: 0.12em;
+  line-height: 1;
+}
+
+.site-navigation__brand-mark {
+  margin-left: 3px;
+  font-family: var(--font-body);
+  font-size: 0.55rem;
+  font-weight: var(--weight-medium);
+}
+
+.site-navigation__menu {
+  margin-left: auto;
+}
+
+.site-navigation__list {
+  display: flex;
+  align-items: center;
+  gap: clamp(1.25rem, 2.5vw, 2.5rem);
+  padding: 0;
+  list-style: none;
+}
+
+.site-navigation__link {
+  position: relative;
+  display: inline-block;
+  padding-block: var(--space-2);
+  color: rgba(244, 240, 232, 0.64);
+  font-size: var(--text-xs);
+  font-weight: var(--weight-medium);
+  letter-spacing: 0.045em;
+  transition: color var(--duration-fast) ease;
+}
+
+.site-navigation__link:hover,
+.site-navigation__link.is-active {
+  color: var(--color-ivory);
+}
+
+.site-navigation__action {
+  display: inline-flex;
+  min-height: 46px;
+  align-items: center;
+  justify-content: center;
+  padding: 0 var(--space-6);
+  border: 1px solid rgba(244, 240, 232, 0.6);
+  background: transparent;
+  color: var(--color-ivory);
+  font-size: var(--text-xs);
+  font-weight: var(--weight-medium);
+  letter-spacing: 0.04em;
+  transition:
+    color var(--duration-normal) var(--ease-standard),
+    background var(--duration-normal) var(--ease-standard),
+    border-color var(--duration-normal) var(--ease-standard);
+}
+
+.site-navigation__action:hover {
+  border-color: var(--color-ivory);
+  background: var(--color-ivory);
+  color: var(--color-ink);
+}
+
+.site-navigation__mobile-action,
+.site-navigation__toggle {
+  display: none;
+}
+
+@media (max-width: 900px) {
+  .site-navigation__inner {
+    min-height: 76px;
+  }
+
+  .site-navigation__desktop-action {
+    display: none;
+  }
+
+  .site-navigation__toggle {
+    position: relative;
+    z-index: calc(var(--z-header) + 1);
+    display: flex;
+    width: 44px;
+    height: 44px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 0;
+    border: 1px solid rgba(244, 240, 232, 0.25);
+    background: transparent;
+  }
+
+  .site-navigation__toggle span {
+    width: 18px;
+    height: 1px;
+    background: var(--color-ivory);
+    transition:
+      transform var(--duration-normal) var(--ease-standard),
+      width var(--duration-normal) var(--ease-standard);
+  }
+
+  .site-navigation__toggle.is-open span:first-child {
+    transform: translateY(3.5px) rotate(45deg);
+  }
+
+  .site-navigation__toggle.is-open span:last-child {
+    transform: translateY(-3.5px) rotate(-45deg);
+  }
+
+  .site-navigation__menu {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    left: 0;
+    display: none;
+    margin: 0;
+    padding: var(--space-8) var(--container-padding) var(--space-10);
+    background: #191817;
+  }
+
+  .site-navigation__menu.is-open {
+    display: block;
+  }
+
+  .site-navigation__list {
+    align-items: stretch;
+    flex-direction: column;
+    gap: var(--space-2);
+  }
+
+  .site-navigation__link {
+    display: block;
+    padding-block: var(--space-3);
+    color: rgba(244, 240, 232, 0.75);
+    font-size: var(--text-base);
+  }
+
+
+  .site-navigation__mobile-action {
+    display: block;
+    margin-top: var(--space-4);
+  }
+
+  .site-navigation__mobile-action .site-navigation__action {
+    width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .site-navigation__link,
+  .site-navigation__action,
+  .site-navigation__toggle span {
+    transition: none;
+  }
+}
